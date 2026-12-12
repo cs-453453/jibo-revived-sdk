@@ -1,5 +1,7 @@
 @echo off
 setlocal
+set "JIBO_LAUNCHER_DIR=%~dp0"
+if exist "%~dp0Jibo SDK.ico" powershell.exe -NoProfile -NonInteractive -Command "$programs = [Environment]::GetFolderPath('Programs'); $root = $env:JIBO_LAUNCHER_DIR; $link = (New-Object -ComObject WScript.Shell).CreateShortcut((Join-Path $programs 'Jibo SDK.lnk')); $link.TargetPath = $env:ComSpec; $q = [char]34; $link.Arguments = '/d /c ' + $q + $q + (Join-Path $root 'Jibo SDK.cmd') + $q + $q; $link.WorkingDirectory = $root; $link.IconLocation = (Join-Path $root 'Jibo SDK.ico') + ',0'; $link.Save()" >nul 2>&1
 if not defined JIBO_SDK_PROFILE set "JIBO_SDK_PROFILE=%USERPROFILE%\.jibo-sdk-pulsar"
 set "PULSAR_HOME=%JIBO_SDK_PROFILE%"
 set "ATOM_HOME=%JIBO_SDK_PROFILE%"

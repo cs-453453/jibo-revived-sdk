@@ -7,6 +7,9 @@ if [[ -d "$location/../Resources/Pulsar.app" ]]; then
 else
   resources="$location"
   editor="$resources/Pulsar/pulsar"
+  if [[ -f "$resources/register-linux-shortcut.py" ]] && command -v python3 >/dev/null; then
+    python3 "$resources/register-linux-shortcut.py" "$location" || true
+  fi
 fi
 
 profile=${JIBO_SDK_PROFILE:-"$HOME/.jibo-sdk-pulsar"}

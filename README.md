@@ -10,7 +10,7 @@ A dedicated Jibo skill editor based on Pulsar. It ships its own editor, launches
 | Windows, x64 | `Jibo SDK.cmd` |
 | Linux, x64 | `Jibo SDK` from the extracted folder |
 
-The macOS wrapper is unsigned. Use the system's normal approval process for downloaded apps. Windows and Linux use portable launchers next to the upstream Pulsar executable.
+The macOS wrapper is unsigned. Use the system's normal approval process for downloaded apps. Windows and Linux use portable launchers next to the upstream Pulsar executable. On first launch, Windows adds a Start menu shortcut with the Jibo icon. Linux adds an application menu entry when Python 3 is available.
 
 ## First launch
 

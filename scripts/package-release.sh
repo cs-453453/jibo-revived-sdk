@@ -72,6 +72,7 @@ JS
     mv "$upstream" "$resources/Pulsar.app"
     cp "$source_dir/app/launch.sh" "$app/Contents/MacOS/Jibo SDK"
     setup_files "$resources/SDK Setup"
+    cp "$source_dir/assets/jibo.icns" "$resources/jibo.icns"
     cat > "$app/Contents/Info.plist" <<PLIST
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
@@ -80,6 +81,7 @@ JS
 <key>CFBundleExecutable</key><string>Jibo SDK</string>
 <key>CFBundleName</key><string>Jibo SDK</string>
 <key>CFBundleDisplayName</key><string>Jibo SDK</string>
+<key>CFBundleIconFile</key><string>jibo.icns</string>
 <key>CFBundlePackageType</key><string>APPL</string>
 <key>CFBundleShortVersionString</key><string>${version#v}</string>
 <key>CFBundleVersion</key><string>${version#v}</string>
@@ -96,11 +98,14 @@ PLIST
       test -n "$executable"
       mv "$(dirname "$executable")" "$app/Pulsar"
       cp "$source_dir/app/launch.cmd" "$app/Jibo SDK.cmd"
+      cp "$source_dir/assets/jibo.ico" "$app/Jibo SDK.ico"
     else
       executable=$(find "$extracted" -type f -name pulsar -perm -100 -print -quit)
       test -n "$executable"
       mv "$(dirname "$executable")" "$app/Pulsar"
       cp "$source_dir/app/launch.sh" "$app/Jibo SDK"
+      cp "$source_dir/app/register-linux-shortcut.py" "$app/register-linux-shortcut.py"
+      cp "$source_dir/assets/jibo.png" "$app/jibo.png"
     fi
     setup_files "$app/SDK Setup"
     if [[ "$platform" == windows-x64 ]]; then
