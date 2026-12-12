@@ -1,0 +1,63 @@
+name: Build Jibo SDK from Pulsar
+
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/pulsar-release.yml
+      - scripts/package-release.sh
+      - scripts/select-release.cjs
+
+permissions:
+  contents: write
+
+concurrency:
+  group: jibo-pulsar-releases
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: macos-latest
+    timeout-minutes: 45
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check upstream and downstream releases
+        id: release
+        shell: bash
+        run: |
+          gh api --paginate --slurp 'repos/pulsar-edit/pulsar/releases?per_page=30' > upstream.json
+          gh api --paginate --slurp "repos/$GH_REPO/releases?per_page=30" > downstream.json
+          node scripts/select-release.cjs upstream.json downstream.json > selected.json
+          if [[ -s selected.json ]]; then
+            version=$(node -p 'require("./selected.json").tag_name')
+            echo "tag=pulsar-$version" >> "$GITHUB_OUTPUT"
+            echo "version=$version" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Build and checksum assets
+        if: steps.release.outputs.tag != ''
+        run: scripts/package-release.sh "$PWD/selected.json" "$RUNNER_TEMP/release-assets"
+      - name: Publish release
+        if: steps.release.outputs.tag != ''
+        env:
+          TAG: ${{ steps.release.outputs.tag }}
+          VERSION: ${{ steps.release.outputs.version }}
+        shell: bash
+        run: |
+          if ! gh release view "$TAG" > /dev/null 2>&1; then
+            gh release create "$TAG" --draft --target "$GITHUB_SHA" \
+              --title "Jibo SDK · Pulsar $VERSION" \
+              --notes "Portable Pulsar-based Jibo SDK app. Use the included SDK Setup with your original SDK and runtime inputs. Upstream: https://github.com/pulsar-edit/pulsar/releases/tag/$VERSION"
+          fi
+          gh release upload "$TAG" "$RUNNER_TEMP/release-assets/"* --clobber
+          gh release edit "$TAG" --draft=false --latest

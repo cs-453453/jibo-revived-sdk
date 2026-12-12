@@ -1,30 +1,41 @@
-# Jibo SDK installer for Pulsar on macOS
+# Jibo SDK
 
-The executable installs Pulsar through Homebrew if it cannot find Pulsar in Applications, then installs and patches Jibo SDK 3.9.10 in Pulsar's user packages. It backs up an existing SDK installation before switching folders.
+A dedicated Jibo skill editor based on Pulsar. It ships its own editor, launches with a separate profile, and opens a bundled Hello, Jibo example. You can keep a regular Pulsar installation beside it.
 
-## Install
+## Apps
 
-Use macOS with Git, Node.js and npm. Homebrew is required if Pulsar or Node.js needs to be installed. The bundled simulator uses an Intel Electron build, so Apple silicon requires Rosetta.
+| Platform | Open after extracting |
+| --- | --- |
+| macOS, Apple silicon or Intel | `Jibo SDK.app` |
+| Windows, x64 | `Jibo SDK.cmd` |
+| Linux, x64 | `Jibo SDK` from the extracted folder |
 
-Supply your copy of the supported Atom SDK archive and the Jibo 6.4.0 package directory from your firmware copy. The second path must contain both `package.json` and `node_modules/jibo-loader`.
+The macOS wrapper is unsigned. Use the system's normal approval process for downloaded apps. Windows and Linux use portable launchers next to the upstream Pulsar executable.
+
+## First launch
+
+The app includes the patched SDK setup and example. Use **Set Up** on macOS, or run the setup launcher in the **SDK Setup** folder on Windows or Linux with the SDK archive and runtime directory as arguments. The setup requires Node.js 22 or newer with npm, Git, tar, curl, the original Atom SDK 3.9.10 archive, and the Jibo 6.4.0 package directory from your firmware copy. The directory must include its `node_modules/jibo-loader` dependency. The release files contain the patches and pinned dependency manifests. Supply the original archive and firmware inputs separately.
 
 ```sh
-./install.command /path/to/jibo-sdk-3.9.10.tgz /path/to/firmware/skill/node_modules/jibo
+bash "SDK Setup/Set Up Jibo SDK.sh" /path/to/jibo-sdk-3.9.10.tgz /path/to/firmware/skill/node_modules/jibo
 ```
 
-With no arguments, the installer looks for the SDK archive in Downloads and the Jibo runtime under `Downloads/JiboOS-10.0.18-master/Skills/jibo-trivia/node_modules/jibo`. Set `PULSAR_HOME` to install into a different Pulsar profile.
+```bat
+"SDK Setup\Set Up Jibo SDK.cmd" "C:\path\to\jibo-sdk-3.9.10.tgz" "C:\path\to\firmware\skill\node_modules\jibo"
+```
 
-The installer pins the published packages from [SDK Packages v1](https://github.com/devsparx/jibo-sdk-recreation/releases/tag/sdk-packages-v1). This repository contains patch data, installer code, dependency manifests and an example. Supply the original SDK and firmware inputs separately.
+Reopen the editor after setup. The standalone profile lives at `~/.jibo-sdk-pulsar` and can be overridden with `JIBO_SDK_PROFILE`. The legacy simulator uses x64 Electron and requires Rosetta on Apple silicon. Native parser assets in the supplied SDK archive may be platform-specific. The renderer, SDK setup, and simulator were tested on Apple silicon macOS. Windows, Linux, and Intel macOS packages have build validation and still need runtime testing.
 
 ## Try the simulator
 
-Reload Pulsar and open the `example` directory as a project folder. In **Local** mode, press **Play**. The example displays **Hello, Jibo!** and updates to **Input works!** when clicked. The 2D view fits the skill page inside the simulator window.
+In **Local** mode, press **Play** with the example project open. The page displays **Hello, Jibo!** and updates to **Input works!** when clicked. The 2D view fits the page inside the simulator window.
 
-For a development robot, use **Jibo → Set Robot IP Address…**. This selects **Remote** mode, which runs the skill window on the Mac and uses the robot's service registry. Remote Play checks `http://ROBOT_IP:8181/registry` and reports a connection failure rather than opening a blank window.
+For a development robot, use **Jibo → Set Robot IP Address…**. This selects **Remote** mode, which runs the skill window on your computer and uses the robot's service registry. Remote Play checks `http://ROBOT_IP:8181/registry` before launching. If the registry is unavailable, check the SDK registry service from the robot's supported administration interface.
 
-If the registry is unreachable, check the SDK registry service and its network binding using the robot's supported administration interface. A ping reply confirms IP reachability alone.
+## Release workflow
 
-```sh
-curl --noproxy '*' --connect-timeout 4 --fail --show-error \
-  http://ROBOT_IP:8181/registry
-```
+The workflow checks upstream stable Pulsar releases every 15 minutes and supports manual dispatch. On its first run it builds the latest stable version. Later runs process releases newer than the latest published Jibo SDK release in version order. One job packages all four platforms and publishes a single GitHub Release, with SHA-256 checksums, after every archive is ready. A retry can resume a draft without creating a duplicate.
+
+The workflow downloads and verifies official [Pulsar releases](https://github.com/pulsar-edit/pulsar/releases). SDK setup pins packages from [SDK Packages v1](https://github.com/devsparx/jibo-sdk-recreation/releases/tag/sdk-packages-v1).
+
+The original macOS-only `install.command` remains available for installing the SDK into an existing regular Pulsar profile.
