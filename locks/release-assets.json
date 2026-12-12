@@ -1,0 +1,157 @@
+[
+  {
+    "name": "animation-utilities-6.0.4.tgz",
+    "url": "https://github.com/devsparx/jibo-sdk-recreation/releases/download/sdk-packages-v1/animation-utilities-6.0.4.tgz",
+    "digest": "sha256:4dafd2bb506d1b425475915fa7a339223a3f9d15259e69dda35c746ba7151d33"
+  },
+  {
+    "name": "jibo-6.4.0.tgz",
+    "url": "https://github.com/devsparx/jibo-sdk-recreation/releases/download/sdk-packages-v1/jibo-6.4.0.tgz",
+    "digest": "sha256:f6c0bc8e592246560275e4d5fdabe220ca1727600ce3e45f0eedff4067d4f38f"
+  },
+  {
+    "name": "jibo-analytics-node-5.0.0.tgz",
+    "url": "https://github.com/devsparx/jibo-sdk-recreation/releases/download/sdk-packages-v1/jibo-analytics-node-5.0.0.tgz",
+    "digest": "sha256:b071c76685924d573834469d268c8e49f5a550311dc8e16674f3672864c83b7a"
+  },
+  {
+    "name": "jibo-anim-db-3.4.0.tgz",
+    "url": "https://github.com/devsparx/jibo-sdk-recreation/releases/download/sdk-packages-v1/jibo-anim-db-3.4.0.tgz",
+    "digest": "sha256:46bdb3fd1acf3d3bc86b30b677e750d592570479bfdf7fd33db035692b34616d"
+  },
+  {
+    "name": "jibo-attention-manager-7.0.4.tgz",
+    "url": "https://github.com/devsparx/jibo-sdk-recreation/releases/download/sdk-packages-v1/jibo-attention-manager-7.0.4.tgz",
+    "digest": "sha256:c2b1953640e41251c6e6b425d50e419a5c09c45ae5b14018183f582359b0200b"
+  },
+  {
+    "name": "jibo-cai-utils-6.1.11.tgz",
+    "url": "https://github.com/devsparx/jibo-sdk-recreation/releases/download/sdk-packages-v1/jibo-cai-utils-6.1.11.tgz",
+    "digest": "sha256:b079d8a378af3e5e2c4767f4ca75d2ad8338625a5d46656020dce7b9bbdadb1c"
+  },
+  {
+    "name": "jibo-client-framework-5.0.4.tgz",
+    "url": "https://github.com/devsparx/jibo-sdk-recreation/releases/download/sdk-packages-v1/jibo-client-framework-5.0.4.tgz",
+    "digest": "sha256:3f0523fc3580cbe1011d6f176e5184c5df0e38d8dbd33e3d5fe873e2d33595cd"
+  },
+  {
+    "name": "jibo-command-protocol-5.0.4.tgz",
+    "url": "https://github.com/devsparx/jibo-sdk-recreation/releases/download/sdk-packages-v1/jibo-command-protocol-5.0.4.tgz",
+    "digest": "sha256:1e534a2ec92b071e07209de95c884191d77853005a9bd32ad972c15d619f0cd6"
+  },
+  {
+    "name": "jibo-common-types-6.0.4.tgz",
+    "url": "https://github.com/devsparx/jibo-sdk-recreation/releases/download/sdk-packages-v1/jibo-common-types-6.0.4.tgz",
+    "digest": "sha256:019a0f0456a75caddad396d0ce86efe8ebd0fd574ffe1261b6f8655a438a3fbd"
+  },
+  {
+    "name": "jibo-dof-arbiter-5.0.4.tgz",
+    "url": "https://github.com/devsparx/jibo-sdk-recreation/releases/download/sdk-packages-v1/jibo-dof-arbiter-5.0.4.tgz",
+    "digest": "sha256:e281134da8483fa0002ba5a43093bd9313a6f0fb84edc06e4d0ce84a0d592ffb"
+  },
+  {
+    "name": "jibo-expression-client-6.0.4.tgz",
+    "url": "https://github.com/devsparx/jibo-sdk-recreation/releases/download/sdk-packages-v1/jibo-expression-client-6.0.4.tgz",
+    "digest": "sha256:c2c570239e4f9e33b0082698b6f2e0b51d3fb4a01bf132b30f6f0a1b32b48cdc"
+  },
+  {
+    "name": "jibo-flow-core-1.4.0.tgz",
+    "url": "https://github.com/devsparx/jibo-sdk-recreation/releases/download/sdk-packages-v1/jibo-flow-core-1.4.0.tgz",
+    "digest": "sha256:aecb811c6ab11a5e9e923b1a44048f35a162903c9ff781c4694ba77736105716"
+  },
+  {
+    "name": "jibo-hub-client-1.0.23.tgz",
+    "url": "https://github.com/devsparx/jibo-sdk-recreation/releases/download/sdk-packages-v1/jibo-hub-client-1.0.23.tgz",
+    "digest": "sha256:c553dd6e29a5e5aec23d696a1f2ad89fec159e59281f0d16c34b4f3895a6a62c"
+  },
+  {
+    "name": "jibo-interfaces-1.0.30.tgz",
+    "url": "https://github.com/devsparx/jibo-sdk-recreation/releases/download/sdk-packages-v1/jibo-interfaces-1.0.30.tgz",
+    "digest": "sha256:0ad5d6b39b843493449a26e27b83b4e22ab3ecaf0d1a7e05ade591c2232c2c5b"
+  },
+  {
+    "name": "jibo-jetstream-client-3.0.4.tgz",
+    "url": "https://github.com/devsparx/jibo-sdk-recreation/releases/download/sdk-packages-v1/jibo-jetstream-client-3.0.4.tgz",
+    "digest": "sha256:afd3b463b1b1d879242f253e46e4e49168e322aaf175229927d8d59f8085c977"
+  },
+  {
+    "name": "jibo-jibo-server-client-3.0.117.tgz",
+    "url": "https://github.com/devsparx/jibo-sdk-recreation/releases/download/sdk-packages-v1/jibo-jibo-server-client-3.0.117.tgz",
+    "digest": "sha256:28b8932ed2aae6c47b545787002aec65f92d6d3f8daadcf03ea73f4e7f69a676"
+  },
+  {
+    "name": "jibo-kb-9.0.4.tgz",
+    "url": "https://github.com/devsparx/jibo-sdk-recreation/releases/download/sdk-packages-v1/jibo-kb-9.0.4.tgz",
+    "digest": "sha256:9412c5a5a5cd9fb659b66e23cd9fd17fb94bebc6d8230af78cb0ac41915c8b43"
+  },
+  {
+    "name": "jibo-keyframes-2.8.0.tgz",
+    "url": "https://github.com/devsparx/jibo-sdk-recreation/releases/download/sdk-packages-v1/jibo-keyframes-2.8.0.tgz",
+    "digest": "sha256:c4a2283f6629d7503d3897bb033d5a5132c0154fcd1185d666e6dad1f724c694"
+  },
+  {
+    "name": "jibo-log-6.0.3.tgz",
+    "url": "https://github.com/devsparx/jibo-sdk-recreation/releases/download/sdk-packages-v1/jibo-log-6.0.3.tgz",
+    "digest": "sha256:005479e2df115bceb10d4ee0f3b314d8a97a5bdbcd2745a8a4abede429ccb298"
+  },
+  {
+    "name": "jibo-node-xml-8.0.4.tgz",
+    "url": "https://github.com/devsparx/jibo-sdk-recreation/releases/download/sdk-packages-v1/jibo-node-xml-8.0.4.tgz",
+    "digest": "sha256:100cfd30906ce02425fc53916c60e94d2abbd536ff91a1fb415605d31be0517f"
+  },
+  {
+    "name": "jibo-parser-download-3.3.22.tgz",
+    "url": "https://github.com/devsparx/jibo-sdk-recreation/releases/download/sdk-packages-v1/jibo-parser-download-3.3.22.tgz",
+    "digest": "sha256:379b2bdb6304e7698309e03527cfad32c36316f486eff6baae590827c593b8a1"
+  },
+  {
+    "name": "jibo-plugins-5.0.4.tgz",
+    "url": "https://github.com/devsparx/jibo-sdk-recreation/releases/download/sdk-packages-v1/jibo-plugins-5.0.4.tgz",
+    "digest": "sha256:660d7818986192b8d07eb60a014b78e136c2ad32cb3552c74ea35d9e55c1b561"
+  },
+  {
+    "name": "jibo-service-clients-5.0.4.tgz",
+    "url": "https://github.com/devsparx/jibo-sdk-recreation/releases/download/sdk-packages-v1/jibo-service-clients-5.0.4.tgz",
+    "digest": "sha256:5d56def9a3db08f6d2fdf8bd775d4de17634d3724d76e2ab7abec4535b6dba33"
+  },
+  {
+    "name": "jibo-service-framework-5.0.4.tgz",
+    "url": "https://github.com/devsparx/jibo-sdk-recreation/releases/download/sdk-packages-v1/jibo-service-framework-5.0.4.tgz",
+    "digest": "sha256:67f9d8150b1d4c9529f4e5c48b8cfa5e2bfba1e58f1de46a3dda8a3fc744131f"
+  },
+  {
+    "name": "jibo-state-machine-8.0.4.tgz",
+    "url": "https://github.com/devsparx/jibo-sdk-recreation/releases/download/sdk-packages-v1/jibo-state-machine-8.0.4.tgz",
+    "digest": "sha256:d22701a152e9b4725ee2b59db6087e15592d5b2e388df4da95b6312efb8b4c9b"
+  },
+  {
+    "name": "jibo-sync-6.0.4.tgz",
+    "url": "https://github.com/devsparx/jibo-sdk-recreation/releases/download/sdk-packages-v1/jibo-sync-6.0.4.tgz",
+    "digest": "sha256:a8e2a1ca2a7b5352df4da7f373a5a6bd6331294a22b3c086c9056db36a2d1a21"
+  },
+  {
+    "name": "jibo-sync-stage-4.0.4.tgz",
+    "url": "https://github.com/devsparx/jibo-sdk-recreation/releases/download/sdk-packages-v1/jibo-sync-stage-4.0.4.tgz",
+    "digest": "sha256:a37ee0d75d803f4a194783261fdbd48ba91410bd7c5500ab5824441392df7134"
+  },
+  {
+    "name": "jibo-three-4.0.4.tgz",
+    "url": "https://github.com/devsparx/jibo-sdk-recreation/releases/download/sdk-packages-v1/jibo-three-4.0.4.tgz",
+    "digest": "sha256:b9f4c6e00d117f599d1425daadb5053a8913b663efd081c079fb41a309907609"
+  },
+  {
+    "name": "jibo-typed-events-7.0.3.tgz",
+    "url": "https://github.com/devsparx/jibo-sdk-recreation/releases/download/sdk-packages-v1/jibo-typed-events-7.0.3.tgz",
+    "digest": "sha256:4c3167494f308b49bf43e9fc7c0bceeaf212fec8284a1a5c2f5028facb854094"
+  },
+  {
+    "name": "jibo-utils-common-1.0.5.tgz",
+    "url": "https://github.com/devsparx/jibo-sdk-recreation/releases/download/sdk-packages-v1/jibo-utils-common-1.0.5.tgz",
+    "digest": "sha256:79d864cf76edc06ed8b9a7b2002f10d37cd4a432b7bb735119d761fb64c9092d"
+  },
+  {
+    "name": "jibo-ws-0.8.1.tgz",
+    "url": "https://github.com/devsparx/jibo-sdk-recreation/releases/download/sdk-packages-v1/jibo-ws-0.8.1.tgz",
+    "digest": "sha256:876ae5d20c95e6f404333224052df188d219b931a53bbd6485c7b17fc7706584"
+  }
+]

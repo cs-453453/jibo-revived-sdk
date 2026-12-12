@@ -1,0 +1,12 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Jibo smoke test</title>
+<body style="background:#111;color:white;text-align:center;font:32px sans-serif;padding-top:20vh">
+<h1 id="message">Hello, Jibo!</h1>
+<button id="test">Tap me</button>
+<script>
+console.log('JIBO_SMOKE_PAGE_LOADED');
+document.getElementById('test').onclick = function () {
+  document.getElementById('message').textContent = 'Input works!';
+};
+</script>

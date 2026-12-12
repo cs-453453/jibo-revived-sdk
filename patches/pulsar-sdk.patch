@@ -1,0 +1,82 @@
+diff --git a/lib/jibo-sdk.js b/lib/jibo-sdk.js
+index f6b72dccef1bef7865fd622a509cfb0ad8e8527f..a9ac59184e73fab2d5486afd881e4b9c3030bb75 100644
+GIT binary patch
+delta 1264
+zcmZ`(O>5LZ7-rjUBZ4Qft)<{}C^}QKS$iwH1`k?qVpZ@W9;VsZ?zBlJOeU?NUAD-A
+zXF<uqgQtQ&K-iPN!K2{KKcFt&JXmM)wJEDPgyhZhKJz^9M?Qa9`Sf+=WLO){3}=UP
+zAM0n|AMH~4gn5xmBo|x06tPVaw3=ZNYfv48*mQc-*?&xTSy+M`?)%h{jS{S2QS$n<
+zwv;UWsGkll0(G%2K(fa|i-p@RiJ89(j*mea5jopkO^tz|G7^3}%{m|gq$dL#Oi4tc
+z)uCMyxzZAme~$?hDEXch2)?KESSn$g$lf4C_}Q)JIAhd0R#VF9lRVy`>Yxd&i~~9m
+zQs|rzWeK(opr9U?6k>3c>ei06_8t%A;2fonWCTT3R&_`hW0fKOh^r(Tl$vt5=Mlf7
+zw6QQC(&?cze8A{osGUAl4_WAti+u%gC^iAyV><)h2s`_&kjjSOJ6twc0P|vKc70V#
+zuHXBmiNdq;0DDpft!5K~n;=)Jo?vTpV{@Zf;9%x0BhVFa$sqF8&<Mq#yPbXSs+eTl
+z2caZFqN-z;WO$2uOd^;9s(Q=slR;9<BFY<;+ObMd;F6UXrTsRQ&1`Hd?vp=1>&pWG
+z6)uJ*IMN+$0e$c1sLV<_Hf4UL%ejF`ORKfaa;Jw})uOsbdoe1gO;DCb#YiXqXK4y_
+zx-p8(k6d@6Kx@r&&#BXnURmRMVvXl-x785!>~cvEHo2{eE!1K{+t!26yFg>^FpIvB
+zKJh5hueb%_=;e6+*V^2c`bQ++){U#94-3Y-3!?|ujJNfSmln&Xc-en=#T0Myd(Cib
+zG9mYCSCX0WJibKnk&h_uV{EFk&en~EIoxmi$;owNaWVZv6(ikHTki!DVl-N~VLY5o
+O-d{GBM{m}RcI_`81&<N{
+
+delta 790
+zcma)(&ubGw6vs*1%?3q5gCWvTw_~ZZcHAUhS`rp7^&nK*gB3iE+1K5X$xfJ^{2~oi
+z2zZtvLvLRC2M9tA(qj*v#FOA3p+Y^Yv#GZ6CJe*;c;C<azW0v4ls<kgJs)L8Go#tj
+z+&k;n*GyZ#I?NPx^vyclRuM})XflOSqNr5JC6gzXY;oFWap*5r>K!T_@Dne99opu~
+zlkIq&$vXJpNoaA}0F0IfEh(NsLk$tpz3*0OFI6d@nvg{B4qzaN#R2rZNHsZf>ud)j
+z2~D8@`Ti7L^;_T$Qnm0=q*SX`E~6EO&+|tjQSJ(=tyR~mWeFiml<cFr^f+zDjR>S?
+zOzritBElt&GuzOC*wm?n;7_SU1evHlB7>#~p!V0w&>aF#!1)(uSpQGrqCq*b42h`y
+zqr&{l;}c6CpJW$`!e<`zR7{(Il^25AqAJ3!J6`yaJz2_kebY#<98zT(U*;lY@%Zv}
+z`+e?$@E5CurQ7(!qW#(`GGCsNV2Y#<ZrNNHu)R7<Vys_~Z1LhFlk$GRl#p0&V7rtf
+z23Hvpy8rfZe!Y9vAC_z<AU8x9LhvBQ?!As+fnyFeY*JUq<a!>SM54RSsIiH)Se_}|
+zN$tU@s3BrAbnwzoaBHa&tL0_Ga))NsDb`nhTJ!qNjm#zO-Ly;DNwr9Sx;>X)6Q>Z$
+zL7I6z5p9P`a445RgT7-TjX{US=nt6f?$Q)I93NnNbN1?V|4^-Zca`YPqJ2$2EZDj6
+I46*B(-^!Q_NB{r;
+
+diff --git a/menus/jibo-atom.cson b/menus/jibo-atom.cson
+index c5385aa99a285aec3b71308c656457f50a520626..ec3098dd37ac3458ed4bd620f3d9483c32ea948b 100644
+GIT binary patch
+delta 53
+zcmext(rLQkF^_m~YKcNneo}skf@gq&V@gU<YH_iip5Ej{773o>)DqnykeqI2!DbHL
+GY+e8ekP;XG
+
+delta 31
+kcmeA){cN(~F%O4NetKq}o}S+1L>39w91v%-9B(!+0J}#DlmGw#
+
+diff --git a/node_modules/jibo-cli/simulator/app.js b/node_modules/jibo-cli/simulator/app.js
+index f188b255fa85cbb60598f9348acc461729b6eb9a..fda5d9a9a5019b37631becdc66ffa54b0a797e9b 100644
+GIT binary patch
+delta 341
+zcmYjNOK!q25Z$oqDW<bPj#T*qRd#?_(4>pfEwY>mqz#_Pb}CgB;tIV37eHc5?^ZiT
+zfESi$=6&Y*P@G?nzqse;2MEX8Z}=HrvC?duhpMrpJ%>pSwXm{Nev>751aWASP|}j)
+z_KU<7{sh=5{i)U@KO7s(E~Fi3<@E*xS<5yX{Ps}^ps6oisktI}%yYn(a<W`ZS4H`@
+znw869f-oM#K$Tl^F32a`y%!kvP;+l8Xbi-KG5I8$c*ktqk{p!8JneEzwYz?T56OIQ
+W&AV!Q3Rw|vs5D7+Vx0c49{mG{J7Kf{
+
+delta 58
+zcmdlJu-I?I1SQ=(+cb?Ly@JG&3{9PU+f<E2y`t3O{G75>jXWKtg2d$P#Pn3Xtm6DU
+NB~4B1&DWIESO9WE6pa7?
+
+diff --git a/node_modules/jibo-cli/simulator/client.js b/node_modules/jibo-cli/simulator/client.js
+index 29cab8e2637ce558debaf4fd253a1021f81c18ea..ee593a01746fc04c6af02528ddc5b7997fd244a2 100644
+GIT binary patch
+delta 782
+zcmaKqK~EDw6vtD05J^Bd6kAH`a|E(mHe>M!Sz>}UV5BD6gaa{Tx;yPo+|De!Q%i-0
+zkHBHRg9k5S`UQ-7H1R8V(|Ge6I6GTW6XRSang9R2_j_;N+i$tA-*XqLTwxus&|M$7
+zt~<mp7#-{hpW1LT4f?3h<%K-Bpng<}_w<cYgEns()e}6CFkrq6v=(8Xc1S;z`04hO
+zMx%MSzk9#6<3K=JH;`!(zI5a4&&b3hA=Sbjkpb>8ZVmBEA$kvpCq?X-5-CI`lVfY$
+z0U59a>$;LKPGjtajB>f364-DjL-}vu%HNSYhAj=vDD4bSofiug4VJZ5gA8;HP;@+L
+zUCl2pRJCK$+&?X(2&Km{>oTs5NQwwT+L6B!X!R_8H@PhYYrm`56OS*veoyy@C6i`Q
+zru&F=Y0ErlApLhb(o858eePQsY7N%wbz3WFB~3P>VM4RnCCsO7l1`2!>PvZ9U9T=r
+zWt1)&&sX0xa*mpX($eLSk&P2M3@O&F1ky!yWDII<?pk4@_$-M+GIS9aoTBkN@59t|
+z>-5xWuC6v+SG^7^>Q#82w?~`mf)&)G-p84A?OK;>_UWj2n+_nr4_RAm3*KQ}2N>@N
+zaJL{^MYE2Fap~4`2To$q7IIhX8^+~8C`7aY2hT>f11Ww=cXRTaBYls+j9`cp8Z(+$
+R2h`mfclrA(<J!^H{7=Z#?1caT
+
+delta 405
+zcmaF<igDu$#toCDZE{je6jE&~^{VpobKMe?OY)1fD)mxQ%QBNw12QX8bAl2}GV`r7
+z(=?QfQj~0Mfhx-~Q_FqxQ&KgnCvT7zn=CIU&uBE+UQT&(j~s`DN;R@kwVDamAPY)t
+zC&`Ej01ZaiqLXPmSy4t@8%5B%#HKtmFD1WRFEcMMwJ1C@r6j|?BqOs}FD)@Sb@ByK
+zSw@Y?E9BI8bW1e#jWo5D3M!PWCbvo|%4MQx^hnK2&nQ9C`A<|vUIW=^hzi|IBx9CI
+zDoj?ESC&z!_Dw9w&`Zn7&o9z2G%(Og)vQ(3OsGxGDNdcdURoUJW9Q91a=osb+foj5
+zO!m#)G%4@4aHU>xYEfotu|{;Ntz9)Ryh1c5n-nQ4DrJ<E6j<r&8ycDG833W7m4%^&
+Zp^~Ofs)nXD$jHs}@((d>jxXY11^{+siq8N5
+
