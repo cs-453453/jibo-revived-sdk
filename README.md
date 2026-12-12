@@ -1,4 +1,4 @@
-# Jibo SDK
+# Jibo SDK (Revived)
 
 A dedicated Jibo skill editor based on Pulsar. It ships its own editor, launches with a separate profile, and opens a bundled Hello, Jibo example. You can keep a regular Pulsar installation beside it.
 
