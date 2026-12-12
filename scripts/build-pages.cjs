@@ -15,6 +15,8 @@ for (const [source, destination] of [
   ['web/index.html', 'index.html'],
   ['web/studio.css', 'studio.css'],
   ['web/studio.js', 'studio.js'],
+  ['web/simulator.js', 'simulator.js'],
+  ['web/robot.js', 'robot.js'],
   ['assets/jibo.png', 'jibo.png'],
   ['example/index.html', 'example.html']
 ]) {

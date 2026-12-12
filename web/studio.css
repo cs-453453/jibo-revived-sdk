@@ -47,3 +47,35 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10
   textarea { min-height: 245px; height: 38vh; }
   output { width: 100%; margin-left: 0; }
 }
+.instruments { margin-top: 14px; }
+.instrument { padding: 14px; display: grid; gap: 12px; }
+.instrument-form { display: grid; gap: 6px; }
+.instrument-form[hidden], button[hidden] { display: none; }
+.instrument-form label { font-size: .86rem; font-weight: 600; }
+.field-row { display: flex; gap: 8px; flex-wrap: wrap; }
+.field-row input {
+  flex: 1; min-width: 140px; padding: 8px 10px;
+  border: 1px solid var(--line); border-radius: 6px; background: #10181f;
+  color: inherit; font: inherit; font-size: .85rem;
+}
+.instrument output { margin-left: 0; }
+.hint { color: var(--muted); font-size: .82rem; line-height: 1.5; }
+.robot-stage {
+  min-height: 143px; display: grid; align-content: center; justify-items: center;
+  gap: 8px; border-radius: 6px; background: #0e161c;
+}
+.virtual-robot { display: grid; justify-items: center; }
+.robot-face {
+  position: relative; width: 76px; height: 68px; border-radius: 49%;
+  background: #060a0e; border: 3px solid #496373;
+}
+.robot-eye {
+  position: absolute; top: calc(50% - 12px); left: calc(50% - 12px);
+  width: 24px; height: 24px; border-radius: 50%; background: var(--accent);
+  transition: transform 180ms ease; box-shadow: 0 0 14px #21cce877;
+}
+.robot-body {
+  width: 57px; height: 29px; margin-top: -2px;
+  border-radius: 12px 12px 18px 18px; background: #496373;
+}
+#sim-caption { padding-inline: 9px; min-height: 1.2em; overflow-wrap: anywhere; }

@@ -3,11 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; frame-src 'self'; base-uri 'none'; object-src 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; frame-src 'self'; connect-src 'self' http: https:; base-uri 'none'; object-src 'none'">
   <title>Jibo Revived SDK · Browser editor</title>
   <link rel="icon" href="./jibo.png" type="image/png">
   <link rel="stylesheet" href="./studio.css">
   <script src="./studio.js" defer></script>
+  <script src="./simulator.js" defer></script>
+  <script src="./robot.js" defer></script>
 </head>
 <body>
   <header class="masthead">
@@ -47,8 +49,38 @@
         </div>
       </section>
     </div>
+    <div class="workspace instruments">
+      <section class="panel" aria-labelledby="simulator-label">
+        <div class="panel-bar"><h2 id="simulator-label">Virtual Jibo</h2><span>Simulator</span></div>
+        <div class="instrument">
+          <div class="robot-stage">
+            <div class="virtual-robot" aria-hidden="true"><div class="robot-face"><div class="robot-eye"></div></div><div class="robot-body"></div></div>
+            <output id="sim-caption" aria-live="polite">Ready</output>
+          </div>
+          <form id="sim-speech" class="instrument-form">
+            <label for="sim-phrase">Virtual speech</label>
+            <div class="field-row"><input id="sim-phrase" maxlength="240" required placeholder="Hello, Jibo!"><button type="submit">Speak</button></div>
+          </form>
+        </div>
+      </section>
+      <section class="panel" aria-labelledby="robot-label">
+        <div class="panel-bar"><h2 id="robot-label">Physical Jibo</h2><span>Local network</span></div>
+        <div class="instrument">
+          <form id="robot-connect" class="instrument-form">
+            <label for="robot-host">Robot IP address</label>
+            <div class="field-row"><input id="robot-host" inputmode="decimal" autocomplete="off" required placeholder="192.168.1.25"><button type="submit" class="primary">Connect</button><button id="disconnect" type="button" hidden>Disconnect</button></div>
+          </form>
+          <p class="hint">Use a recent Chrome version and allow local network access when prompted.</p>
+          <output id="robot-status" aria-live="polite">Disconnected</output>
+          <form id="robot-speech" class="instrument-form" hidden>
+            <label for="robot-phrase">Send speech to Jibo</label>
+            <div class="field-row"><input id="robot-phrase" maxlength="240" required placeholder="Hello from the browser"><button type="submit">Speak on robot</button></div>
+          </form>
+        </div>
+      </section>
+    </div>
     <footer>
-      <p>Preview HTML, CSS, and JavaScript here. Robot connections, motion, speech, and Node.js APIs require the desktop SDK.</p>
+      <p>Preview HTML skills, simulate speech and gaze, or connect directly to a development robot for registry access and text-to-speech. Native skills and the full simulator use the desktop SDK.</p>
       <p id="version"></p>
     </footer>
   </main>

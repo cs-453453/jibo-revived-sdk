@@ -25,10 +25,19 @@ function saveDraft() {
   }
 }
 
+const simulatorBridge = `<script>
+Object.defineProperty(window, 'jiboSimulator', {
+  value: Object.freeze({
+    speak: text => parent.postMessage({type: 'jibo-sim-speak', text: String(text)}, '*'),
+    look: (x, y) => parent.postMessage({type: 'jibo-sim-look', x: Number(x), y: Number(y)}, '*')
+  })
+});
+</script>`;
+
 function preview() {
   const source = editor.value.replace(/^\s*<!doctype\s+html\s*>/i, '');
   frame.srcdoc = '<!doctype html><meta http-equiv="Content-Security-Policy" content="' +
-    policy + '"><meta charset="utf-8">' + source;
+    policy + '"><meta charset="utf-8">' + simulatorBridge + source;
   status.textContent = 'Preview updated';
 }
 

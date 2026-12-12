@@ -42,6 +42,8 @@ The original macOS-only `install.command` remains available for installing the S
 
 ## Browser edition
 
-The [browser editor](https://cs-453453.github.io/jibo-revived-sdk/) opens, previews, and exports HTML skills. Drafts are stored in the browser. Use the desktop app for robot connections and native SDK APIs.
+The [browser editor](https://cs-453453.github.io/jibo-revived-sdk/) opens, previews, and exports HTML skills. Drafts are stored in the browser. A virtual robot supports simulated speech and gaze. In the skill preview, use `jiboSimulator.speak('Hello')` and `jiboSimulator.look(0.5, -0.25)`. Gaze coordinates range from -1 to 1.
+
+The **Physical Jibo** panel connects directly from a compatible browser to a development robot on the same network. Use a recent Chrome release and grant Local Network Access when prompted. The panel reads the registry and offers an explicit text-to-speech control when the robot advertises that service. Preview code has no access to the physical robot. Use the desktop SDK for native skills and the full simulator.
 
 The release workflow deploys the browser edition to GitHub Pages after each successful desktop release. It also deploys the current edition after a browser-source push or a manual workflow run. The repository's Pages source must be set to **GitHub Actions**.
