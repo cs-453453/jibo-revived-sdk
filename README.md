@@ -39,3 +39,9 @@ The workflow checks upstream stable Pulsar releases every 15 minutes and support
 The workflow downloads and verifies official [Pulsar releases](https://github.com/pulsar-edit/pulsar/releases). SDK setup pins packages from [SDK Packages v1](https://github.com/devsparx/jibo-sdk-recreation/releases/tag/sdk-packages-v1).
 
 The original macOS-only `install.command` remains available for installing the SDK into an existing regular Pulsar profile.
+
+## Browser edition
+
+The [browser editor](https://cs-453453.github.io/jibo-revived-sdk/) opens, previews, and exports HTML skills. Drafts are stored in the browser. Use the desktop app for robot connections and native SDK APIs.
+
+The release workflow deploys the browser edition to GitHub Pages after each successful desktop release. It also deploys the current edition after a browser-source push or a manual workflow run. The repository's Pages source must be set to **GitHub Actions**.

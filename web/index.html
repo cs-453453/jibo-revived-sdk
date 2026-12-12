@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; frame-src 'self'; base-uri 'none'; object-src 'none'">
+  <title>Jibo Revived SDK · Browser editor</title>
+  <link rel="icon" href="./jibo.png" type="image/png">
+  <link rel="stylesheet" href="./studio.css">
+  <script src="./studio.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="identity">
+      <img src="./jibo.png" alt="" width="44" height="44">
+      <div>
+        <h1>Jibo Revived SDK</h1>
+        <p>Browser editor</p>
+      </div>
+    </div>
+    <a id="release" class="button" href="https://github.com/cs-453453/jibo-revived-sdk/releases/latest">Desktop downloads</a>
+  </header>
+
+  <main>
+    <div class="toolbar" aria-label="Project tools">
+      <button id="open" type="button">Open HTML</button>
+      <input id="file" type="file" accept=".html,.htm,text/html" hidden>
+      <button id="download" type="button">Save index.html</button>
+      <button id="reset" type="button">Load example</button>
+      <output id="status" aria-live="polite"></output>
+    </div>
+    <div class="workspace">
+      <section class="panel source" aria-labelledby="source-label">
+        <div class="panel-bar">
+          <h2 id="source-label">index.html</h2>
+          <button id="run" type="button" class="primary">Run preview</button>
+        </div>
+        <textarea id="editor" aria-labelledby="source-label" spellcheck="false" autocapitalize="off" autocomplete="off" wrap="off"></textarea>
+      </section>
+      <section class="panel preview" aria-labelledby="preview-label">
+        <div class="panel-bar">
+          <h2 id="preview-label">Skill preview</h2>
+          <span>1280 × 720</span>
+        </div>
+        <div class="viewport" id="viewport">
+          <iframe id="preview" title="Skill screen preview" sandbox="allow-scripts" referrerpolicy="no-referrer" width="1280" height="720"></iframe>
+        </div>
+      </section>
+    </div>
+    <footer>
+      <p>Preview HTML, CSS, and JavaScript here. Robot connections, motion, speech, and Node.js APIs require the desktop SDK.</p>
+      <p id="version"></p>
+    </footer>
+  </main>
+</body>
+</html>
