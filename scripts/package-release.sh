@@ -109,9 +109,9 @@ PLIST
     fi
     setup_files "$app/SDK Setup"
     if [[ "$platform" == windows-x64 ]]; then
-      ditto -c -k --keepParent "$app" "$output/$artifact.zip"
+      ditto -c -k --norsrc --keepParent "$app" "$output/$artifact.zip"
     else
-      tar -czf "$output/$artifact.tar.gz" -C "$(dirname "$app")" "$(basename "$app")"
+      COPYFILE_DISABLE=1 tar -czf "$output/$artifact.tar.gz" -C "$(dirname "$app")" "$(basename "$app")"
     fi
   fi
   rm -rf "$stage/$platform"
